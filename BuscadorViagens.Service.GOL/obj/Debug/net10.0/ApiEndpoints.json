@@ -1,0 +1,18 @@
+[
+  {
+    "ContainingType": "BuscadorViagens.Service.GOL.Controllers.GolFlightsController",
+    "Method": "SearchFlights",
+    "RelativePath": "api/gol/flights/search",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "BuscadorViagens.Service.GOL.Application.DTOs.FlightSearchRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  }
+]

@@ -1,0 +1,6 @@
+@BuscadorViagens.Service.GOL_HostAddress = http://localhost:5031
+
+GET {{BuscadorViagens.Service.GOL_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
