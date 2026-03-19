@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BuscadorViagens.Service.GOL")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f346924734077024d85bca0e2b1e12a3675fa43f")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+76099e5ea45ed7009d4e426d1044c261044eb841")]
 [assembly: System.Reflection.AssemblyProductAttribute("BuscadorViagens.Service.GOL")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BuscadorViagens.Service.GOL")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

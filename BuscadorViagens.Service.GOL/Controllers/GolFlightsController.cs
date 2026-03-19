@@ -19,7 +19,6 @@ public class GolFlightsController : ControllerBase
     public async Task<IActionResult> SearchFlights([FromBody] FlightSearchRequest request)
     {
         var flights = await _flightService.SearchFlightsAsync(request);
-
         return Ok(flights);
     }
 }

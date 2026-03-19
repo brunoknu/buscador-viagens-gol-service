@@ -54,6 +54,11 @@
             "type": "string",
             "format": "date-time"
           },
+          "returnDate": {
+            "type": "string",
+            "format": "date-time",
+            "nullable": true
+          },
           "adults": {
             "type": "integer",
             "format": "int32"

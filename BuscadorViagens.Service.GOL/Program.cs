@@ -1,43 +1,35 @@
 using BuscadorViagens.Service.GOL.Application.Interfaces;
 using BuscadorViagens.Service.GOL.Infrastructure.Crawlers;
+using BuscadorViagens.Service.GOL.Infrastructure.Options;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// Controllers
 builder.Services.AddControllers();
 
-// Dependency Injection
-builder.Services.AddScoped<IFlightSearchService, GolCrawlerService>();
+builder.Services.Configure<GolApiOptions>(
+    builder.Configuration.GetSection(GolApiOptions.SectionName));
 
-// Swagger
+builder.Services.AddHttpClient<IFlightSearchService, GolCrawlerService>();
+
 builder.Services.AddEndpointsApiExplorer();
 builder.Services.AddSwaggerGen();
 
-// CORS (para evitar erro "Failed to fetch")
 builder.Services.AddCors(options =>
 {
     options.AddPolicy("AllowAll", policy =>
     {
-        policy
-            .AllowAnyOrigin()
-            .AllowAnyMethod()
-            .AllowAnyHeader();
+        policy.AllowAnyOrigin()
+              .AllowAnyMethod()
+              .AllowAnyHeader();
     });
 });
 
 var app = builder.Build();
 
-// CORS
 app.UseCors("AllowAll");
 
-// Swagger
 app.UseSwagger();
-
-app.UseSwaggerUI(c =>
-{
-    c.SwaggerEndpoint("/swagger/v1/swagger.json", "BuscadorViagens GOL API V1");
-    c.RoutePrefix = "swagger";
-});
+app.UseSwaggerUI();
 
 app.UseHttpsRedirection();
 
